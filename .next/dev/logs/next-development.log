@@ -1,0 +1,52 @@
+[00:00:00.709] Server  LOG     
+[00:00:00.709] Server  LOG        We detected TypeScript in your project and reconfigured your tsconfig.json file for you.
+[00:00:00.709] Server  LOG        The following suggested values were added to your tsconfig.json. These values can be changed to fit your project's needs:
+
+[00:00:00.710] Server  LOG        	- include was updated to add '.next/dev/types/**/*.ts'
+[00:00:00.710] Server  LOG     
+[00:00:00.710] Server  LOG        The following mandatory changes were made to your tsconfig.json:
+
+[00:00:00.710] Server  LOG        	- jsx was set to react-jsx (next.js uses the React automatic runtime)
+[00:00:00.710] Server  LOG     
+[00:00:00.883] Server  LOG      ✓ Ready in 579ms
+[00:00:20.467] Server  LOG      ○ Compiling / ...
+[00:00:23.364] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:23.661] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:00:23.661] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:00:23.661] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765565278884}
+[00:00:28.439] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/diensten color: rgb(120, 120, 120) color: inherit {"dp":"/diensten","o":"http://localhost:3000/diensten","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765565283667}
+[00:00:29.583] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/galerij color: rgb(120, 120, 120) color: inherit {"dp":"/galerij","o":"http://localhost:3000/galerij","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765565284814}
+[00:00:30.381] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/over-ons color: rgb(120, 120, 120) color: inherit {"dp":"/over-ons","o":"http://localhost:3000/over-ons","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765565285609}
+[00:00:30.880] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/contact color: rgb(120, 120, 120) color: inherit {"dp":"/contact","o":"http://localhost:3000/contact","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765565286106}
+[00:00:36.219] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/over-ons color: rgb(120, 120, 120) color: inherit {"dp":"/over-ons","o":"http://localhost:3000/over-ons","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765565291449}
+[00:00:38.783] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765565294009}
+[00:00:46.132] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/diensten color: rgb(120, 120, 120) color: inherit {"dp":"/diensten","o":"http://localhost:3000/diensten","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765565301359}
+[00:00:50.491] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/evenementen color: rgb(120, 120, 120) color: inherit {"dp":"/evenementen","o":"http://localhost:3000/evenementen","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765565305719}
+[00:00:53.489] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/galerij color: rgb(120, 120, 120) color: inherit {"dp":"/galerij","o":"http://localhost:3000/galerij","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765565308719}
+[00:00:58.347] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/over-ons color: rgb(120, 120, 120) color: inherit {"dp":"/over-ons","o":"http://localhost:3000/over-ons","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765565313572}
+[00:01:02.755] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/contact color: rgb(120, 120, 120) color: inherit {"dp":"/contact","o":"http://localhost:3000/contact","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765565317986}
+[00:01:56.997] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/evenementen color: rgb(120, 120, 120) color: inherit {"dp":"/evenementen","o":"http://localhost:3000/evenementen","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765565372227}
+[00:01:58.266] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/diensten color: rgb(120, 120, 120) color: inherit {"dp":"/diensten","o":"http://localhost:3000/diensten","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765565373494}
+[00:01:58.950] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/galerij color: rgb(120, 120, 120) color: inherit {"dp":"/galerij","o":"http://localhost:3000/galerij","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765565374179}
+[00:02:09.527] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/diensten color: rgb(120, 120, 120) color: inherit {"dp":"/diensten","o":"http://localhost:3000/diensten","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765565384746}
+[00:02:20.085] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/galerij color: rgb(120, 120, 120) color: inherit {"dp":"/galerij","o":"http://localhost:3000/galerij","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765565395310}
+[00:02:20.831] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/over-ons color: rgb(120, 120, 120) color: inherit {"dp":"/over-ons","o":"http://localhost:3000/over-ons","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765565396058}
+[00:02:20.998] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/contact color: rgb(120, 120, 120) color: inherit {"dp":"/contact","o":"http://localhost:3000/contact","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765565396223}
+[00:02:21.362] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/galerij color: rgb(120, 120, 120) color: inherit {"dp":"/galerij","o":"http://localhost:3000/galerij","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765565396586}
+[00:02:22.047] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/diensten color: rgb(120, 120, 120) color: inherit {"dp":"/diensten","o":"http://localhost:3000/diensten","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765565397268}
+[00:02:23.970] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765565399195}
+[00:04:16.132] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:04:16.591] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:04:16.591] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:04:16.591] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765565511821}
+[00:06:32.437] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:06:32.814] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:06:32.814] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:06:32.814] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765565647978}
+[00:07:21.071] Server  LOG      ✓ Compiled in 325ms
+[00:08:03.664] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/diensten color: rgb(120, 120, 120) color: inherit {"dp":"/diensten","o":"http://localhost:3000/diensten","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765565738892}
+[00:08:13.978] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/contact color: rgb(120, 120, 120) color: inherit {"dp":"/contact","o":"http://localhost:3000/contact","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765565749206}
+[00:08:20.136] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/over-ons color: rgb(120, 120, 120) color: inherit {"dp":"/over-ons","o":"http://localhost:3000/over-ons","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765565755362}
+[00:08:29.605] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765565764832}
+[00:08:29.993] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/diensten color: rgb(120, 120, 120) color: inherit {"dp":"/diensten","o":"http://localhost:3000/diensten","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765565765224}
+[00:08:47.641] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765565782868}
